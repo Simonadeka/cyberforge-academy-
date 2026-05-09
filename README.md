@@ -19,7 +19,7 @@ Whether you’re a beginner or brushing up on fundamentals, this app provides a 
 ## 📢 Share & Connect
 If you find this project useful:
 - Share the app with your network
-- Connect with me on [LinkedIn](https://www.linkedin.com) to discuss ideas and improvements
+- Connect with me on [LinkedIn]ttps://www.linkedin.com/in/simon-adeka/) to discuss ideas and improvements
 - Contribute feedback or suggestions via GitHub Issues
 
 ## 🛠️ Tech
